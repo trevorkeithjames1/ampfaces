@@ -10,18 +10,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}, 
-					{word : 'Turk1'}]
+				    {image : 'b01.jpg'}, 
+					{image : 'b02.jpg'}, 
+					{image : 'b03.jpg'}, 
+					{image : 'b04.jpg'}, 
+					{image : 'b05.jpg'}, 
+					{image : 'b06.jpg'}, 
+					{image : 'b07.jpg'}, 
+					{image : 'b08.jpg'}, 
+					{image : 'b09.jpg'}, 
+					{image : 'b10.jpg'}, 
+					{image : 'b11.jpg'}, 
+					{image : 'b12.jpg'}]
 
 			}, 
 			{
@@ -29,18 +29,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'White people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}, 
-					{word : 'White1'}]
+				    {image : 'w01.jpg'}, 
+					{image : 'w02.jpg'}, 
+					{image : 'w03.jpg'}, 
+					{image : 'w04.jpg'}, 
+					{image : 'w05.jpg'}, 
+					{image : 'w06.jpg'}, 
+					{image : 'w07.jpg'}, 
+					{image : 'w08.jpg'}, 
+					{image : 'w09.jpg'}, 
+					{image : 'w10.jpg'}, 
+					{image : 'w11.jpg'}, 
+					{image : 'w12.jpg'}]
 			}
 		],
 
@@ -48,11 +48,11 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 		{
 			nameForLogging : 'examplePrime', //Will be used in the logging
 			//An array of all media objects for this category.
-			mediaArray : [{word : 'Turk1'}, {word : 'Turk1'}, {word : 'White1'}]
+			mediaArray : [{image : 'ampchair.jpg'}, {image : 'amplamp.jpg'}, {image : 'ampumbrella.jpg'}]
 		},
 
 		base_url : {//Where are your images at?
-			image : 'https://trevorkeithjames1.github.io/ampfaces/'
+			image : 'https://baranan.github.io/minno-tasks/images/ampImages'
 		}
 	});
 });
