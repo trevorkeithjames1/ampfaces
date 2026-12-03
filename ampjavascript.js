@@ -10,18 +10,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}, 
-					{word : 'Turk1.jpg'}]
+				    {word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}, 
+					{word : 'Turk1'}]
 
 			}, 
 			{
@@ -29,18 +29,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'White people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}, 
-					{word : 'White1.jpg'}]
+				    {word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}, 
+					{word : 'White1'}]
 			}
 		],
 
@@ -48,7 +48,7 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 		{
 			nameForLogging : 'examplePrime', //Will be used in the logging
 			//An array of all media objects for this category.
-			mediaArray : [{word : 'Turk1.jpg'}, {word : 'Turk1.jpg'}, {word : 'White1.jpg'}]
+			mediaArray : [{word : 'Turk1'}, {word : 'Turk1'}, {word : 'White1'}]
 		},
 
 		base_url : {//Where are your images at?
