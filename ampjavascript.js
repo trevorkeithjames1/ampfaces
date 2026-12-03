@@ -11,11 +11,11 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				//An array of all media objects for this category.
 				mediaArray : [
 				    {word : 'test'}, 
-					{image : 'b02.jpg'}, 
-					{image : 'b03.jpg'}, 
-					{image : 'b04.jpg'}, 
-					{image : 'b05.jpg'}, 
-					{image : 'b06.jpg'}, 
+					{word : 'test'}, 
+					{word : 'test'}, 
+					{word : 'test'}, 
+					{word : 'test'}, 
+					{word : 'test'}, 
 					{image : 'b07.jpg'}, 
 					{image : 'b08.jpg'}, 
 					{image : 'b09.jpg'}, 
