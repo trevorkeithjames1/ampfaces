@@ -10,18 +10,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}, 
-					{image : 'Turk1.jpg'}]
+				    {word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}, 
+					{word : 'Turk1.jpg'}]
 
 			}, 
 			{
@@ -29,18 +29,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'White people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}, 
-					{image : 'White1.jpg'}]
+				    {word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}, 
+					{word : 'White1.jpg'}]
 			}
 		],
 
@@ -48,7 +48,7 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 		{
 			nameForLogging : 'examplePrime', //Will be used in the logging
 			//An array of all media objects for this category.
-			mediaArray : [{image : 'Turk1.jpg'}, {image : 'Turk1.jpg'}, {image : 'White1.jpg'}]
+			mediaArray : [{word : 'Turk1.jpg'}, {word : 'Turk1.jpg'}, {word : 'White1.jpg'}]
 		},
 
 		base_url : {//Where are your images at?
