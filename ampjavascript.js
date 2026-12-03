@@ -10,7 +10,7 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {image : 'b01.jpg'}, 
+				    {word : 'test'}, 
 					{image : 'b02.jpg'}, 
 					{image : 'b03.jpg'}, 
 					{image : 'b04.jpg'}, 
