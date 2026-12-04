@@ -10,18 +10,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}, 
-					{word : 'Arsenal'}]
+				    {word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}, 
+					{word : 'Esther'}]
 
 			}, 
 			{
@@ -52,7 +52,7 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 		},
 
 		base_url : {//Where are your images at?
-			image : 'https://baranan.github.io/minno-tasks/images/ampImages'
+			image : 'https://trevorkeithjames1.github.io/ampfaces/images/'
 		}
 	});
 });
