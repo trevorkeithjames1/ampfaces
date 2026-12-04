@@ -10,18 +10,18 @@ define(['pipAPI', 'https://cdn.jsdelivr.net/gh/baranan/minno-tasks@0.*/amp/qualt
 				nameForLogging : 'Black people', //Will be used in the logging
 				//An array of all media objects for this category.
 				mediaArray : [
-				    {word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}, 
-					{word : 'Esther'}]
+				    {word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}, 
+					{word : 'Arsenal'}]
 
 			}, 
 			{
